@@ -2,7 +2,7 @@
 
 A comprehensive web application for analyzing and comparing Large Language Model (LLM) performance across multiple dimensions including quality, cost, energy efficiency, and response time.
 
-## 🎯 Overview
+##  Overview
 
 This dashboard provides an intuitive interface to compare AI language models across 30 diverse tasks, helping users make informed decisions about model selection based on their specific needs and constraints.
 
@@ -15,7 +15,7 @@ This dashboard provides an intuitive interface to compare AI language models acr
 - **Real-time Filtering**: Filter by models and task categories
 - **Data Export**: Download analysis results in CSV format
 
-## 📊 Dashboard Sections
+##  Dashboard Sections
 
 ### 1. Overview
 - Key performance indicators (KPIs)
@@ -40,7 +40,7 @@ This dashboard provides an intuitive interface to compare AI language models acr
 - Green AI best practices
 - Key insights and trends
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### Prerequisites
 
@@ -85,7 +85,7 @@ ai-model-comparison-dashboard/
 └── README.md                  # Project documentation
 ```
 
-## 📈 Data
+##  Data
 
 The dashboard analyzes performance data from various AI language models including:
 
@@ -106,7 +106,7 @@ The application expects an Excel file with the following columns:
 - `energy_kwh`: Energy consumption in kWh
 - `co2_kg`: CO₂ emissions in kg
 
-## 🛠 Technologies Used
+##  Technologies Used
 
 - **Streamlit**: Web application framework
 - **Pandas**: Data manipulation and analysis
@@ -123,7 +123,7 @@ This dashboard emphasizes sustainable AI practices by:
 - Highlighting efficiency trade-offs
 - Promoting awareness of environmental impact
 
-## 📊 Metrics Explained
+##  Metrics Explained
 
 ### Quality Score
 Performance rating from 1-5 based on task completion accuracy and relevance.
@@ -140,7 +140,7 @@ Estimated operational cost in euros, calculated based on energy consumption.
 ### Efficiency Score
 Composite metric combining quality, cost, energy, and speed performance.
 
-## 🚀 Deployment
+##  Deployment
 
 ### Streamlit Cloud (Recommended)
 
@@ -163,13 +163,10 @@ streamlit run app.py
 4. Push to the branch (`git push origin feature/amazing-feature`)
 5. Open a Pull Request
 
-## 📝 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ## 👥 Authors
 
-- Your Name - *Initial work*
+- Grâce Esther DONG 
 
 ## 🙏 Acknowledgments
 
