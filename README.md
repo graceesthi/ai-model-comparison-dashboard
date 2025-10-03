@@ -155,7 +155,7 @@ Composite metric combining quality, cost, energy, and speed performance.
 streamlit run app.py
 ```
 
-## 🤝 Contributing
+##  Contributing
 
 1. Fork the repository
 2. Create a feature branch (`git checkout -b feature/amazing-feature`)
@@ -164,18 +164,18 @@ streamlit run app.py
 5. Open a Pull Request
 
 
-## 👥 Authors
+##  Authors
 
 - Grâce Esther DONG 
 
-## 🙏 Acknowledgments
+##  Acknowledgments
 
 - Green AI Course 2025
 - Streamlit community for the excellent framework
 - Plotly for interactive visualizations
 - All contributors to the open-source libraries used
 
-## 📞 Support
+##  Support
 
 If you encounter any issues or have questions, please:
 1. Check the existing issues on GitHub
